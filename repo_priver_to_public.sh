@@ -6,7 +6,7 @@ cd "$BASE_DIR" || { echo "Dossier $BASE_DIR introuvable"; exit 1; }
 
 for repo in */; do
   repo_name=$(basename "$repo")
-  echo "🚀 Traitement du dossier : $repo_name"
+  echo "Traitement du dossier : $repo_name"
 
   cd "$repo_name" || continue
 
@@ -27,7 +27,7 @@ for repo in */; do
   # Pousser vers GitHub
   git push -u origin "$BRANCH" || git push -u origin master
 
-  echo "✅ $repo_name poussé avec succès !"
+  echo " $repo_name poussé avec succès !"
   cd ..
 done
 
